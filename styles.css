@@ -1,0 +1,100 @@
+body { 
+    font-family: Oswald, serif;
+    background-color: #E6BCCD;
+    text-align: center;
+    margin: auto;
+    padding: 20px;
+}
+main {
+    margin-top: 20px;
+}
+h1, p {
+    text-align: center;
+}
+h1 {
+    font-size: 3.2rem;
+    font-family: 'Cossete Texte', serif;
+    font-weight: 900;
+}
+p {
+    font-size: 1.2rem;
+    margin-top: -35px;
+    color: #141515;
+}
+.first-p {
+    margin-top: 10px;
+    font-size: 1.4rem;
+    color: #2B3B3A;
+}
+figure {
+    margin: 15px 0;
+    padding: 20px 0;
+}
+img {
+    display: block;
+    margin: 15px auto;
+    padding-top: 20px;
+    max-width: 100%;
+    height: auto;
+}
+figcaption {
+    color: #231C11;
+    text-align: center;
+    letter-spacing: 1px;
+    font-family: Georgia, serif;
+    padding: 5px;
+}
+h2 { 
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    padding: 15px;
+    letter-spacing: 2px;
+    
+}
+ul {
+    max-width: 720px;
+    margin: 0 auto;  
+    text-align: left;
+    list-style: disc outside;
+    padding-left: 1.25rem;
+}
+li {
+    display: list-item;
+    font-size: 20px;
+    margin-bottom: 20px;
+    line-height: 1.35;
+}
+span {
+    font-family: Impact
+}
+a {
+    text-decoration: none;
+}
+hr {
+    margin: 5px auto;
+    max-width: 80%;
+}
+.quote {
+    margin-top: 10px;
+    padding: 5px;
+    font-size: 1.5rem;
+    font-style: italic;
+    letter-spacing: 0.4px;
+}
+div > p {
+    margin-top: -20px;
+    padding: 0;
+    font-style: normal;
+}
+.link {
+    width: 35%;
+    padding: 15px;
+    margin: 30px auto 10px;
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    border: solid 2px #9A275A;
+}
+.link-container {
+    margin-top: 20px;
+}
+
